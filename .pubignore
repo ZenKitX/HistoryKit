@@ -1,0 +1,22 @@
+# Build outputs
+build/
+.dart_tool/
+
+# Coverage
+coverage/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# Misc
+.DS_Store
+*.log
+
+# Project specific
+ZenUIKit 项目提交方案.md
+RELEASE_CHECKLIST.md
+RELEASE_SUMMARY.md
